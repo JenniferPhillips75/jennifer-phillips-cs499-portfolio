@@ -1,36 +1,303 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jennifer Phillips | CS Portfolio</title>
+    <title>Jennifer Phillips | CS 499 ePortfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #263445;
+            background: #f5f7fa;
+        }
+
+        header {
+            background: #18324f;
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.4rem;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #e4edf5;
+        }
+
+        nav {
+            background: #315f86;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #18324f;
+            border-bottom: 2px solid #dce3ea;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #315f86;
+        }
+
+        .project {
+            border: 1px solid #dce3ea;
+            border-radius: 8px;
+            padding: 18px;
+            margin: 18px 0;
+            background: #f8fafc;
+        }
+
+        a {
+            color: #245b89;
+        }
+
+        .button {
+            display: inline-block;
+            background: #315f86;
+            color: white;
+            padding: 10px 16px;
+            margin: 5px 5px 5px 0;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background: #18324f;
+        }
+
+        footer {
+            background: #18324f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
 </head>
+
 <body>
+
+<header>
     <h1>Jennifer Phillips</h1>
-    <h2>Computer Science ePortfolio</h2>
+    <p>Computer Science ePortfolio | Southern New Hampshire University</p>
+    <p>CS 499 Capstone</p>
+</header>
 
-    <p>
-        Welcome to my Computer Science ePortfolio at Southern New Hampshire University.
-        This website will showcase projects I have completed throughout my degree program
-        and the improvements I make as part of my capstone.
-    </p>
+<nav>
+    <a href="#about">Welcome</a>
+    <a href="#assessment">Self-Assessment</a>
+    <a href="#projects">Artifacts</a>
+    <a href="#review">Code Review</a>
+</nav>
 
-    <h2>About Me</h2>
-    <p>
-        I am working toward my Computer Science degree with an interest in cybersecurity.
-        Returning to school after many years has challenged me to learn new skills while
-        balancing work and family. Through my coursework, I have gained experience with
-        programming, databases, application development, and software testing.
-    </p>
+<main>
 
-    <h2>My Projects</h2>
-    <ul>
-        <li>Software Engineering and Design: Mobile Application</li>
-        <li>Algorithms and Data Structures: OpenGL Graphics Project</li>
-        <li>Databases: Animal Shelter Database</li>
-    </ul>
+    <section id="about">
+        <h2>Welcome to My Computer Science ePortfolio</h2>
 
-    <p>More details about my projects and enhancements will be added as my portfolio develops.</p>
+        <p>
+            Welcome to my Computer Science ePortfolio. This portfolio
+            showcases my growth throughout the Computer Science
+            program at Southern New Hampshire University.
+
+            It includes my professional self-assessment, original
+            and enhanced artifacts, supporting narratives, and
+            code review. These projects demonstrate my experience
+            with software development, algorithms and data
+            structures, databases, problem-solving, and security.
+        </p>
+    </section>
+
+    <section id="assessment">
+        <h2>Professional Self-Assessment</h2>
+
+        <p>
+            My professional self-assessment reflects on my growth
+            throughout the Computer Science program, the technical
+            skills I have developed, my problem-solving abilities,
+            and my professional goals.
+        </p>
+
+        <a class="button"
+           href="self-assesment/Professional%20Self-Assessment.docx">
+           View Professional Self-Assessment
+        </a>
+    </section>
+
+    <section id="projects">
+        <h2>CS 499 Capstone Artifacts</h2>
+
+        <p>
+            The following artifacts demonstrate enhancements
+            in the three required areas of computer science.
+        </p>
+
+        <div class="project">
+            <h3>1. Software Design and Engineering</h3>
+
+            <p>
+                <strong>Event Tracker / Android Application</strong>
+            </p>
+
+            <p>
+                This enhancement demonstrates application
+                development, software design, functionality,
+                input validation, and security.
+            </p>
+
+            <a class="button"
+               href="software-design/CS%20499%20Milestone%20Two_%20Enhancement%20One%20%23U2013%20Software%20Design%20and%20Engineering%20(2)%20(2).docx">
+               Enhancement Narrative
+            </a>
+
+            <a class="button"
+               href="software-design/EventTrackingApp_Jennifer_Phillips_Final.zip">
+               Enhanced Project Files
+            </a>
+
+        </div>
+
+        <div class="project">
+            <h3>2. Algorithms and Data Structures</h3>
+
+            <p>
+                <strong>CS 330 OpenGL Graphics Project</strong>
+            </p>
+
+            <p>
+                This enhancement demonstrates graphics
+                programming, code organization, reusable
+                functionality, and problem-solving.
+            </p>
+
+            <a class="button"
+               href="algorithms/CS%20499%20Milestone%20Enhancement%20Narrative%20%23U2013%20OpenGL%20Graphics%20Enhancement.docx">
+               Enhancement Narrative
+            </a>
+
+            <a class="button"
+               href="algorithms/CS499_CS330_Enhancement/">
+               Enhanced Project Files
+            </a>
+
+        </div>
+
+        <div class="project">
+            <h3>3. Databases</h3>
+
+            <p>
+                <strong>CS 340 Animal Shelter Database</strong>
+            </p>
+
+            <p>
+                This enhancement demonstrates database
+                development, data management, application
+                functionality, and database integration.
+            </p>
+
+            <a class="button"
+               href="databases/CS%20499%20Milestone%20Enhancement%20Three%20-%20Animal%20Shelter%20Search%20Enhancement%20Narrative%20(1).docx">
+               Enhancement Narrative
+            </a>
+
+            <a class="button"
+               href="databases/CS340Project_Two_JP_CS499_Enhancement%20(1).zip">
+               Enhanced Project Files
+            </a>
+
+        </div>
+    </section>
+
+    <section id="review">
+        <h2>CS 499 Code Review</h2>
+
+        <p>
+            My code review presents the original application,
+            identifies areas for improvement, and discusses
+            the enhancements planned for the capstone project.
+        </p>
+
+        <a class="button"
+           href="https://youtu.be/pCyKbOpWtVw"
+           target="_blank"
+           rel="noopener noreferrer">
+           Watch Code Review Video
+        </a>
+    </section>
+
+    <section>
+        <h2>Additional Coursework</h2>
+
+        <p>
+            Additional coursework throughout the Computer
+            Science program, including CS 465 Travlr Getaways,
+            provided further opportunities to develop my
+            programming, application development, and
+            full-stack development skills.
+        </p>
+
+        <p>
+            These experiences contributed to my overall
+            professional growth but are not presented as
+            additional CS 499 capstone artifacts.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Jennifer Phillips | Computer Science ePortfolio | CS 499</p>
+    <p>Southern New Hampshire University</p>
+</footer>
+
 </body>
 </html>
