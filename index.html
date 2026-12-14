@@ -4,36 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Jennifer Phillips | CS 499 ePortfolio</title>
+    <title>Jennifer Phillips | CS 499 Computer Science ePortfolio</title>
 
     <style>
         * {
             box-sizing: border-box;
+            margin: 0;
+            padding: 0;
         }
 
         body {
-            margin: 0;
             font-family: Arial, Helvetica, sans-serif;
             line-height: 1.6;
-            color: #263445;
-            background: #f5f7fa;
+            color: #333;
+            background-color: #f4f6f8;
         }
 
         header {
-            background: #18324f;
+            background-color: #172b4d;
             color: white;
-            padding: 45px 20px;
             text-align: center;
+            padding: 45px 20px;
         }
 
         header h1 {
-            margin: 0;
-            font-size: 2.4rem;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
         }
 
         nav {
-            background: #315f86;
+            background-color: #243f66;
             padding: 14px;
             text-align: center;
         }
@@ -41,7 +41,7 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin: 0 12px;
+            margin: 0 14px;
             font-weight: bold;
         }
 
@@ -50,73 +50,79 @@
         }
 
         main {
-            max-width: 1000px;
-            margin: auto;
-            padding: 25px 20px;
+            max-width: 1050px;
+            margin: 30px auto;
+            padding: 0 20px;
         }
 
         section {
-            background: white;
-            padding: 25px;
+            background-color: white;
             margin-bottom: 25px;
+            padding: 28px;
             border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
 
         h2 {
-            color: #18324f;
-            border-bottom: 2px solid #dce3ea;
-            padding-bottom: 8px;
+            color: #172b4d;
+            border-bottom: 2px solid #d7e0eb;
+            padding-bottom: 10px;
+            margin-bottom: 18px;
         }
 
         h3 {
-            color: #315f86;
+            color: #243f66;
+            margin-top: 20px;
+            margin-bottom: 8px;
         }
 
-        .project {
-            border: 1px solid #dce3ea;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 20px 0;
-            background: #f8fafc;
+        p {
+            margin-bottom: 14px;
         }
 
-        .button {
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #185abc;
+        }
+
+        .resource-link {
             display: inline-block;
-            background: #315f86;
-            color: white;
-            padding: 10px 16px;
-            margin: 5px 5px 5px 0;
-            border-radius: 5px;
-            text-decoration: none;
+            margin: 5px 0 12px;
+            font-weight: bold;
         }
 
-        .button:hover {
-            background: #18324f;
-        }
-
-        .note {
-            background: #fff4dc;
-            border-left: 4px solid #d69b30;
-            padding: 12px;
-            margin-top: 12px;
+        .intro {
+            font-size: 1.08rem;
         }
 
         footer {
-            background: #18324f;
+            background-color: #172b4d;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 22px;
+            margin-top: 35px;
         }
 
-        @media (max-width: 600px) {
+        @media (max-width: 700px) {
             nav a {
                 display: inline-block;
-                margin: 6px;
+                margin: 6px 8px;
             }
 
             header h1 {
-                font-size: 1.8rem;
+                font-size: 1.7rem;
+            }
+
+            section {
+                padding: 20px;
             }
         }
     </style>
@@ -126,222 +132,202 @@
 
 <header>
     <h1>Jennifer Phillips</h1>
-    <p>Computer Science ePortfolio</p>
-    <p>Southern New Hampshire University | CS 499 Capstone</p>
+    <p>Computer Science Capstone ePortfolio</p>
+    <p>CS 499 | Southern New Hampshire University</p>
 </header>
 
 <nav>
-    <a href="#about">Welcome</a>
-    <a href="#assessment">Self-Assessment</a>
-    <a href="#projects">Capstone Artifacts</a>
-    <a href="#review">Code Review</a>
+    <a href="#self-assessment">Self-Assessment</a>
+    <a href="#software-design">Software Design</a>
+    <a href="#algorithms">Algorithms</a>
+    <a href="#databases">Databases</a>
+    <a href="#code-review">Code Review</a>
 </nav>
 
 <main>
 
-    <section id="about">
-        <h2>Welcome to My Computer Science ePortfolio</h2>
-
-        <p>
-            Welcome to my Computer Science ePortfolio at Southern
-            New Hampshire University. This portfolio showcases
-            my growth throughout the Computer Science program
-            and demonstrates the technical skills I have
-            developed through my coursework and capstone project.
+    <section id="welcome">
+        <h2>Welcome to My ePortfolio</h2>
+        <p class="intro">
+            Welcome to my Computer Science Capstone ePortfolio. This portfolio
+            highlights my growth throughout the Computer Science program and
+            demonstrates the skills and knowledge I have developed in software
+            design and engineering, algorithms and data structures, and database
+            development.
         </p>
-
         <p>
-            The portfolio includes my professional self-assessment,
-            original and enhanced artifacts, enhancement narratives,
-            and code review. These materials demonstrate my
-            experience with software development, algorithms
-            and data structures, databases, problem-solving,
-            and security.
+            The projects included in this portfolio represent my ability to
+            analyze existing applications, identify areas for improvement,
+            implement enhancements, and apply computer science principles to
+            practical problems.
         </p>
     </section>
 
-    <section id="assessment">
+    <section id="self-assessment">
         <h2>Professional Self-Assessment</h2>
 
         <p>
-            My professional self-assessment reflects on my
-            development throughout the Computer Science program,
-            the technical skills I have gained, my problem-solving
-            abilities, and my professional goals.
+            Throughout my Computer Science program, I have developed a stronger
+            understanding of how to approach technical challenges, evaluate
+            problems, and develop effective solutions. My experience has helped
+            me become more confident in troubleshooting, analyzing code, and
+            applying what I have learned to real-world situations.
         </p>
 
-        <a class="button"
+        <p>
+            The following professional self-assessment reflects my growth,
+            technical abilities, communication skills, and goals as I move
+            forward in the computer science field.
+        </p>
+
+        <a class="resource-link"
            href="self-assesment/Professional%20Self-Assessment.docx">
-           View Professional Self-Assessment
+            View Professional Self-Assessment
         </a>
     </section>
 
-    <section id="projects">
-        <h2>CS 499 Capstone Artifacts</h2>
+    <section id="software-design">
+        <h2>Software Design and Engineering</h2>
 
         <p>
-            The following three artifacts represent my
-            enhancements in the required areas of computer
-            science. Each section includes its enhancement
-            narrative and links to the original and enhanced
-            project materials where available.
+            This enhancement focuses on the Event Tracker Android application.
+            The project demonstrates software design and engineering concepts,
+            including application functionality, user input, data handling,
+            security, and error management.
         </p>
 
-        <!-- SOFTWARE DESIGN -->
+        <h3>Enhancement Narrative</h3>
+        <p>
+            The narrative explains the changes made to the application, the
+            reasoning behind those changes, and the software engineering skills
+            demonstrated through the enhancement.
+        </p>
 
-        <div class="project">
+        <a class="resource-link"
+           href="software-design/CS%20499%20Milestone%20Two_%20Enhancement%20One%20%E2%80%93%20Software%20Design%20and%20Engineering%20(2)%20(2).docx">
+            View Software Design and Engineering Enhancement Narrative
+        </a>
 
-            <h3>1. Software Design and Engineering</h3>
+        <h3>Original Event Tracker Project</h3>
+        <p>
+            This is the original Event Tracker project before the capstone
+            enhancements.
+        </p>
 
-            <h4>Event Tracker / Android Application</h4>
+        <a class="resource-link"
+           href="software-design/EventTrackingApp_Jennifer_Phillips_Final.zip">
+            Download Original Event Tracker Project
+        </a>
 
-            <p>
-                This project demonstrates my experience with
-                Android application development, software design,
-                functionality, input validation, error handling,
-                and security.
-            </p>
+        <h3>Enhanced Event Tracker Project</h3>
+        <p>
+            This is the enhanced version of the Event Tracker application.
+        </p>
 
-            <a class="button"
-               href="software-design/CS%20499%20Milestone%20Two_%20Enhancement%20One%20%E2%80%93%20Software%20Design%20and%20Engineering%20(2)%20(2).docx">
-               Enhancement Narrative
-            </a>
+        <a class="resource-link"
+           href="software-design/EventTrackingApp_Enhanced_Jennifer_Phillips%20(1).zip">
+            Download Enhanced Event Tracker Project
+        </a>
 
-            <a class="button"
-               href="software-design/EventTrackingApp_Jennifer_Phillips_Final.zip">
-               View Enhanced Project
-            </a>
-
-            <div class="note">
-                The original Event Tracker project is not
-                currently included as a separate artifact
-                in this repository. The original project
-                files still need to be added if they are
-                available.
-            </div>
-
-        </div>
-
-        <!-- ALGORITHMS -->
-
-        <div class="project">
-
-            <h3>2. Algorithms and Data Structures</h3>
-
-            <h4>CS330 OpenGL Graphics Project</h4>
-
-            <p>
-                This enhancement demonstrates graphics
-                programming, reusable functionality,
-                code organization, mesh processing,
-                and problem-solving.
-            </p>
-
-            <a class="button"
-               href="algorithms/CS%20499%20Milestone%20Enhancement%20Narrative%20%E2%80%93%20OpenGL%20Graphics%20Enhancement.docx">
-               Enhancement Narrative
-            </a>
-
-            <a class="button"
-               href="https://github.com/JenniferPhillips75/jennifer-phillips-cs499-portfolio/tree/main/algorithms/CS499_Recreated_Project"
-               target="_blank"
-               rel="noopener noreferrer">
-               View Original Project
-            </a>
-
-            <a class="button"
-               href="https://github.com/JenniferPhillips75/jennifer-phillips-cs499-portfolio/tree/main/algorithms/CS499_CS330_Enhancement"
-               target="_blank"
-               rel="noopener noreferrer">
-               View Enhanced Project
-            </a>
-
-        </div>
-
-        <!-- DATABASES -->
-
-        <div class="project">
-
-            <h3>3. Databases</h3>
-
-            <h4>CS340 Animal Shelter Database</h4>
-
-            <p>
-                This enhancement demonstrates database
-                development, data management, application
-                functionality, and database integration.
-                The enhanced application includes a web-based
-                search interface using HTML, JavaScript,
-                Python, Flask, and MongoDB.
-            </p>
-
-            <a class="button"
-               href="databases/CS%20499%20Milestone%20Enhancement%20Three%20-%20Animal%20Shelter%20Search%20Enhancement%20Narrative%20(1).docx">
-               Enhancement Narrative
-            </a>
-
-            <a class="button"
-               href="databases/CS340Project_Two_JP%20(1)%20(1).zip">
-               View Original Project
-            </a>
-
-            <a class="button"
-               href="databases/CS340Project_Two_JP_CS499_Enhancement%20(1).zip">
-               View Enhanced Project
-            </a>
-
-        </div>
-
+        <h3>Supporting Milestone Document</h3>
+        <a class="resource-link"
+           href="software-design/CS499-Milestone-Two.docx">
+            View CS499 Milestone Two Document
+        </a>
     </section>
 
-    <!-- CODE REVIEW -->
-
-    <section id="review">
-
-        <h2>CS 499 Code Review</h2>
+    <section id="algorithms">
+        <h2>Algorithms and Data Structures</h2>
 
         <p>
-            My code review presents the existing application,
-            identifies areas for improvement, and explains
-            the enhancements planned for my capstone project.
+            This enhancement focuses on the OpenGL graphics project. It
+            demonstrates the use of algorithms, data structures, object
+            rendering, and problem-solving techniques to improve the
+            functionality and presentation of a graphics application.
         </p>
 
-        <a class="button"
+        <h3>Enhancement Narrative</h3>
+        <a class="resource-link"
+           href="algorithms/CS%20499%20Milestone%20Enhancement%20Narrative%20%E2%80%93%20OpenGL%20Graphics%20Enhancement.docx">
+            View Algorithms and Data Structures Enhancement Narrative
+        </a>
+
+        <h3>Original OpenGL Project</h3>
+        <a class="resource-link"
+           href="https://github.com/JenniferPhillips75/jennifer-phillips-cs499-portfolio/tree/main/algorithms/CS499_Recreated_Project">
+            View Original OpenGL Project Files
+        </a>
+
+        <h3>Enhanced OpenGL Project</h3>
+        <a class="resource-link"
+           href="https://github.com/JenniferPhillips75/jennifer-phillips-cs499-portfolio/tree/main/algorithms/CS499_CS330_Enhancement">
+            View Enhanced OpenGL Project Files
+        </a>
+    </section>
+
+    <section id="databases">
+        <h2>Databases</h2>
+
+        <p>
+            This enhancement focuses on the Animal Shelter database project.
+            It demonstrates database development, data management, database
+            queries, and the use of database technologies to retrieve and
+            organize information.
+        </p>
+
+        <h3>Enhancement Narrative</h3>
+        <a class="resource-link"
+           href="databases/CS%20499%20Milestone%20Enhancement%20Three%20-%20Animal%20Shelter%20Search%20Enhancement%20Narrative%20(1).docx">
+            View Database Enhancement Narrative
+        </a>
+
+        <h3>Original Animal Shelter Project</h3>
+        <a class="resource-link"
+           href="databases/CS340Project_Two_JP%20(1)%20(1).zip">
+            Download Original Animal Shelter Project
+        </a>
+
+        <h3>Enhanced Animal Shelter Project</h3>
+        <a class="resource-link"
+           href="databases/CS340Project_Two_JP_CS499_Enhancement%20(1).zip">
+            Download Enhanced Animal Shelter Project
+        </a>
+    </section>
+
+    <section id="code-review">
+        <h2>Code Review</h2>
+
+        <p>
+            The code review provides an overview of the original project,
+            identifies areas for improvement, and discusses the planned
+            enhancements completed as part of the Computer Science Capstone.
+        </p>
+
+        <a class="resource-link"
            href="https://youtu.be/pCyKbOpWtVw"
            target="_blank"
            rel="noopener noreferrer">
-           Watch Code Review Video
+            Watch Code Review Video
         </a>
-
     </section>
 
-    <!-- ADDITIONAL COURSEWORK -->
-
-    <section>
-
-        <h2>Additional Coursework</h2>
+    <section id="additional-coursework">
+        <h2>Additional Computer Science Experience</h2>
 
         <p>
-            Additional coursework throughout the Computer
-            Science program, including CS465 Travlr Getaways,
-            provided further opportunities to develop my
-            programming, application development, and
-            full-stack development skills.
+            In addition to the projects presented in this portfolio, my
+            coursework has provided experience with application development,
+            programming, database concepts, and software development practices.
+            These experiences have continued to strengthen my technical
+            knowledge and problem-solving abilities.
         </p>
-
-        <p>
-            These experiences contributed to my overall
-            professional growth but are not presented as
-            additional CS 499 capstone artifacts.
-        </p>
-
     </section>
 
 </main>
 
 <footer>
-    <p>Jennifer Phillips | Computer Science ePortfolio</p>
-    <p>Southern New Hampshire University | CS 499</p>
+    <p>Jennifer Phillips | CS 499 Computer Science Capstone</p>
+    <p>Southern New Hampshire University</p>
 </footer>
 
 </body>
